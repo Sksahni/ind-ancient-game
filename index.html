@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ancient Indian Mysteries Quiz | Explore Indus Valley Civilization Secrets</title>
+    <meta name="description" content="Test your knowledge with our Ancient Indian Mysteries Quiz. Discover fascinating facts about the Indus Valley Civilization, Harappa, Mohenjo-daro, and more.">
+    <meta name="keywords" content="ancient india quiz, indus valley civilization, harappa, mohenjo-daro, indian history, archaeology quiz, ancient mysteries">
+    <meta name="author" content="Ancient Mysteries Quiz">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Ancient Indian Mysteries Quiz | Explore Indus Valley Civilization">
+    <meta property="og:description" content="Test your knowledge about Ancient Indian civilizations with our interactive quiz. Discover the secrets of Harappa, Mohenjo-daro and more.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://example.com/ancient-indian-quiz">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Quiz",
+      "name": "Ancient Indian Mysteries Quiz",
+      "description": "Interactive quiz about Ancient Indian civilizations and mysteries",
+      "numberOfQuestions": "30",
+      "educationalLevel": "Beginner to Advanced",
+      "about": {
+        "@type": "Thing",
+        "name": "Indus Valley Civilization"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "Ancient Mysteries Quiz"
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Homepage Styles */
+        :root {
+            --bg-dark: #071027;
+            --glass: rgba(255,255,255,0.06);
+            --accent: #FFD166;
+            --muted: #B9D6FF;
+            --card: #0b1b2b;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(180deg, #021025 0%, #061126 60%);
+            color: #E6F0FF;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+        
+        .homepage {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Header Styles */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 28px;
+            background: linear-gradient(180deg, rgba(2,6,23,0.25), rgba(2,6,23,0.05));
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+        }
+        
+        .logo .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 14px rgba(255,209,102,0.35);
+        }
+        
+        nav a {
+            color: var(--muted);
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: white;
+        }
+        
+        /* Hero Section */
+        .hero {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 64px 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-inner {
+            width: 100%;
+            max-width: 1100px;
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .hero-card {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+            border-radius: 14px;
+            padding: 30px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+            border: 1px solid rgba(255,255,255,0.03);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 8px 0;
+            color: #F8FAFF;
+            line-height: 1.05;
+        }
+        
+        .sub {
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+        
+        /* Level Preview Styles */
+        .preview {
+            background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+            border-radius: 14px;
+            padding: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+            border: 1px solid rgba(255,255,255,0.03);
+        }
+        
+        .preview h3 {
+            margin-bottom: 15px;
+            color: #F8FAFF;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .tag {
+            background: rgba(255,209,102,0.2);
+            color: var(--accent);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+        
+        .level-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .level-card {
+            background: rgba(255,255,255,0.03);
+            padding: 12px 15px;
+            border-radius: 10px;
+            border-left: 3px solid var(--accent);
+        }
+        
+        .difficulty {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        
+        .difficulty.easy {
+            background: #4CAF50;
+        }
+        
+        .difficulty.medium {
+            background: #FF9800;
+        }
+        
+        .difficulty.hard {
+            background: #F44336;
+        }
+        
+        /* CTAs */
+        .cta-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 18px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            background: linear-gradient(90deg, #FFB86B, #FF9662);
+            color: #08102A;
+            padding: 12px 24px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            box-shadow: 0 8px 20px rgba(255,148,78,0.3);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            font-size: 1rem;
+            min-width: 140px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(255,148,78,0.5);
+        }
+        
+        .btn.secondary {
+            background: transparent;
+            border: 2px solid rgba(255,255,255,0.1);
+            color: var(--muted);
+            box-shadow: none;
+        }
+        
+        .btn.secondary:hover {
+            background: rgba(255,255,255,0.05);
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        
+        /* Make Start button more prominent */
+        #startBtn {
+            background: linear-gradient(90deg, #FFB86B, #FF8A50);
+            box-shadow: 0 8px 25px rgba(255,148,78,0.4);
+            font-size: 1.1rem;
+            padding: 14px 28px;
+            border: 2px solid rgba(255,255,255,0.2);
+        }
+        
+        /* Floating Blog Button */
+        .floating-blog-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .blog-btn {
+            background: linear-gradient(135deg, #8e2de2, #4a00e0);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 15px 25px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(142, 45, 226, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .blog-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(142, 45, 226, 0.6);
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+        
+        /* Card Grid Page Styles */
+        .card-grid-page {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .card-grid-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card-grid-header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+        
+        .card-grid-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+        
+        .card-grid-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .mystery-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .mystery-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+        
+        .card-image {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .card-content p {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .card-tag {
+            display: inline-block;
+            background: #8e2de2;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        
+        .card-grid-actions {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        /* Email Collection Page Styles */
+        .email-page {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .email-container {
+            max-width: 500px;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .email-card {
+            background: white;
+            border-radius: 20px;
+            width: 100%;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s ease;
+            padding: 30px;
+        }
+        
+        .email-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .email-header {
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+            position: relative;
+            margin: -30px -30px 25px -30px;
+        }
+        
+        .email-header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+        
+        .email-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+        
+        .email-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .form-group label {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .form-group input {
+            padding: 12px 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .form-group input:focus {
+            border-color: #8e2de2;
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(142, 45, 226, 0.1);
+        }
+        
+        .email-actions {
+            display: flex;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .email-btn {
+            padding: 12px 24px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            transition: all 0.3s;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .email-btn.primary {
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            color: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        .email-btn.primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .email-btn.secondary {
+            background: transparent;
+            border: 2px solid #8e2de2;
+            color: #8e2de2;
+        }
+        
+        .email-btn.secondary:hover {
+            background: rgba(142, 45, 226, 0.1);
+        }
+        
+        /* Quiz Page Styles (Full Screen) */
+        .quiz-page {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        
+        .quiz-container {
+            max-width: 100%;
+            width: 100%;
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .quiz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            margin-bottom: 20px;
+        }
+        
+        .back-button {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .quiz-title {
+            color: white;
+            font-size: 1.5rem;
+            text-align: center;
+            flex: 1;
+        }
+        
+        .quiz-card {
+            background: white;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s ease;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .quiz-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .card-header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            color: white;
+        }
+        
+        .card-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+        
+        .card-body {
+            padding: 25px 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        
+        .stat {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .stat-value {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #4a00e0;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.8rem;
+            color: #666;
+            font-weight: 600;
+        }
+        
+        .question-container {
+            margin-bottom: 20px;
+            flex: 1;
+        }
+        
+        #question {
+            font-size: 1.2rem;
+            line-height: 1.5;
+            margin-bottom: 20px;
+            color: #333;
+            font-weight: 600;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #8e2de2;
+        }
+        
+        .options {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .option-btn {
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            background: white;
+            cursor: pointer;
+            text-align: left;
+            transition: all 0.3s;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .option-btn:hover {
+            border-color: #8e2de2;
+            background: #f9f5ff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .option-btn:active {
+            transform: translateY(0);
+        }
+        
+        .option-btn.correct {
+            border-color: #4CAF50;
+            background: #E8F5E9;
+            color: #2E7D32;
+        }
+        
+        .option-btn.wrong {
+            border-color: #F44336;
+            background: #FFEBEE;
+            color: #C62828;
+        }
+        
+        .option-icon {
+            margin-right: 10px;
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+        
+        .feedback-container {
+            text-align: center;
+            margin: 20px 0;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #feedback {
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            display: inline-block;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .correct-feedback {
+            color: #2E7D32;
+            background: #E8F5E9;
+            border: 1px solid #C8E6C9;
+        }
+        
+        .wrong-feedback {
+            color: #C62828;
+            background: #FFEBEE;
+            border: 1px solid #FFCDD2;
+        }
+        
+        .timer-container {
+            text-align: center;
+            margin: 15px 0;
+        }
+        
+        #timer {
+            display: inline-block;
+            padding: 8px 20px;
+            background: #ffeb3b;
+            border-radius: 20px;
+            font-weight: bold;
+            color: #333;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .action-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        #next-btn {
+            padding: 15px 40px;
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #next-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        #next-btn:active {
+            transform: translateY(0);
+        }
+        
+        #next-btn i {
+            margin-left: 8px;
+        }
+        
+        .progress-bar {
+            height: 6px;
+            background: #e0e0e0;
+            border-radius: 0 0 0 20px;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+        }
+        
+        .progress {
+            height: 100%;
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            border-radius: 0 0 0 20px;
+            transition: width 0.5s ease;
+        }
+        
+        .level-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            backdrop-filter: blur(5px);
+        }
+        
+        .quiz-complete {
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .quiz-complete i {
+            font-size: 4rem;
+            color: #4a00e0;
+            margin-bottom: 20px;
+        }
+        
+        .quiz-complete h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #4a00e0;
+        }
+        
+        .quiz-complete p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            color: #555;
+        }
+        
+        .restart-btn {
+            padding: 12px 30px;
+            background: linear-gradient(to right, #8e2de2, #4a00e0);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            margin-top: 20px;
+        }
+        
+        .restart-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .rating-container {
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .rating-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #4a00e0;
+            font-weight: 600;
+        }
+        
+        .stars {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .star {
+            font-size: 2.5rem;
+            color: #ddd;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .star:hover {
+            transform: scale(1.2);
+        }
+        
+        .star.active {
+            color: #ffc107;
+        }
+        
+        .rating-feedback {
+            font-size: 1.1rem;
+            margin-top: 10px;
+            color: #666;
+            font-weight: 500;
+            min-height: 24px;
+        }
+        
+        /* Auto-advance countdown */
+        .auto-advance-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        #auto-advance-countdown {
+            display: inline-block;
+            padding: 8px 15px;
+            background: #4CAF50;
+            border-radius: 15px;
+            font-weight: bold;
+            color: white;
+            font-size: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-inner {
+                grid-template-columns: 1fr;
+            }
+            
+            .preview {
+                order: -1;
+                margin-bottom: 20px;
+            }
+            
+            .email-actions {
+                flex-direction: column;
+            }
+            
+            .quiz-card {
+                max-width: 100%;
+                margin: 0 10px;
+            }
+            
+            .stats-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .stat {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .stat-value {
+                margin-bottom: 0;
+            }
+            
+            .floating-blog-btn {
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .blog-btn {
+                padding: 12px 20px;
+                font-size: 0.9rem;
+            }
+            
+            .card-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+            
+            .card-grid-header h1 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .quiz-card {
+                border-radius: 15px;
+            }
+            
+            .card-header h1 {
+                font-size: 1.5rem;
+            }
+            
+            .option-btn {
+                padding: 12px;
+                font-size: 0.95rem;
+            }
+            
+            #question {
+                font-size: 1.1rem;
+                padding: 12px;
+            }
+            
+            #next-btn {
+                padding: 12px 30px;
+                width: 100%;
+            }
+            
+            .star {
+                font-size: 2rem;
+            }
+            
+            nav a {
+                display: none;
+            }
+            
+            header {
+                padding: 12px 16px;
+            }
+            
+            .btn {
+                min-width: 120px;
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            
+            #startBtn {
+                padding: 12px 24px;
+                font-size: 1rem;
+            }
+            
+            .floating-blog-btn {
+                bottom: 15px;
+                right: 15px;
+            }
+            
+            .blog-btn {
+                padding: 10px 18px;
+                font-size: 0.85rem;
+            }
+            
+            .card-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .card-grid-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .card-content h3 {
+                font-size: 1.2rem;
+            }
+        }
+        
+        @media (max-width: 350px) {
+            .card-header {
+                padding: 20px 15px;
+            }
+            
+            .card-body {
+                padding: 20px 15px;
+            }
+            
+            .option-btn {
+                padding: 10px;
+            }
+            
+            #question {
+                font-size: 1rem;
+            }
+            
+            .star {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* Hide homepage when other pages are active */
+        .card-grid-active .homepage {
+            display: none;
+        }
+        
+        .card-grid-active .card-grid-page {
+            display: block;
+        }
+        
+        .quiz-active .homepage {
+            display: none;
+        }
+        
+        .quiz-active .quiz-page {
+            display: block;
+        }
+        
+        .email-active .homepage {
+            display: none;
+        }
+        
+        .email-active .email-page {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Blog Button -->
+    <div class="floating-blog-btn">
+        <a href="https://ombihari.blogspot.com/?m=1" target="_blank" class="blog-btn" aria-label="Visit our blog">
+            <i class="fas fa-blog"></i>
+            <span>Our Blog</span>
+        </a>
+    </div>
+
+    <!-- Homepage -->
+    <div class="homepage">
+        <header>
+            <div class="logo">
+                <span class="dot" aria-hidden="true"></span>
+                <div>
+                    <div style="font-size:0.95rem">Ancient Mysteries</div>
+                    <div style="font-size:0.72rem; color:var(--muted); margin-top:2px">Quiz • India</div>
+                </div>
+            </div>
+            <nav>
+                <a href="#about" id="aboutLink">About</a>
+                <a href="#levels" id="levelsLink">Levels</a>
+                <a href="#how" id="howLink">How to Play</a>
+                <a href="#leaderboard" id="leaderboardLink">Leaderboard</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <main class="hero">
+            <div class="hero-inner">
+                <div class="hero-card">
+                    <h1 id="heroTitle">Unlock the Secrets of Ancient India</h1>
+                    <p class="sub">30 unsolved mysteries • Automatic levels • Timed challenges • Auto-advance questions</p>
+
+                    <p style="color:var(--muted); margin-bottom:6px">Are you ready to test your knowledge? Start the journey and explore ancient enigmas.</p>
+
+                    <div class="cta-row">
+                        <button class="btn" id="startBtn" aria-label="Start the quiz">▶ Start Quiz</button>
+                        <button class="btn secondary" id="learnBtn" aria-label="Learn more about the quiz">📜 Learn More</button>
+                    </div>
+
+                    <div style="margin-top:18px; color:var(--muted); font-size:0.9rem">
+                        <strong>Tip:</strong> Questions auto-advance after you answer. No need to click "Next"!
+                    </div>
+                </div>
+
+                <aside class="preview">
+                    <h3>Level Preview <span class="tag">Auto-progress</span></h3>
+                    <div style="margin-top:10px" class="level-grid">
+                        <div class="level-card">
+                            <strong><span class="difficulty easy"></span>Basic</strong>
+                            <div style="color:var(--muted); font-size:0.88rem">Warm-up Qs, learn the map.</div>
+                        </div>
+                        <div class="level-card">
+                            <strong><span class="difficulty medium"></span>Medium</strong>
+                            <div style="color:var(--muted); font-size:0.88rem">Timed rounds & slightly tricky.</div>
+                        </div>
+                        <div class="level-card">
+                            <strong><span class="difficulty hard"></span>Hard</strong>
+                            <div style="color:var(--muted); font-size:0.88rem">Unlock secrets & high points.</div>
+                        </div>
+                    </div>
+
+                    <hr style="border:none; height:1px; background:rgba(255,255,255,0.02); margin:14px 0" />
+
+                    <div style="display:flex; gap:10px; align-items:center;">
+                        <div style="flex:1">
+                            <div style="font-size:0.9rem; color:var(--muted)">Questions</div>
+                            <div style="font-weight:700; margin-top:6px">30 Mysteries</div>
+                        </div>
+                        <div style="flex:1">
+                            <div style="font-size:0.9rem; color:var(--muted)">Mode</div>
+                            <div style="font-weight:700; margin-top:6px">Auto-Advance</div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <!-- Card Grid Page -->
+    <div class="card-grid-page">
+        <div class="card-grid-container">
+            <div class="card-grid-header">
+                <h1>Ancient Indian Mystery Games</h1>
+                <p>Choose a mystery to explore and test your knowledge</p>
+            </div>
+            
+            <div class="card-grid">
+                <div class="mystery-card" data-game="indus-valley">
+                    <div class="card-image" style="background: linear-gradient(to right, #8e2de2, #4a00e0);"></div>
+                    <div class="card-content">
+                        <h3>Indus Valley Civilization</h3>
+                        <p>Explore the mysteries of one of the world's earliest urban civilizations with advanced city planning.</p>
+                        <span class="card-tag">Archaeology</span>
+                    </div>
+                </div>
+                
+                <div class="mystery-card" data-game="harappa">
+                    <div class="card-image" style="background: linear-gradient(to right, #FFB86B, #FF9662);"></div>
+                    <div class="card-content">
+                        <h3>Harappa Secrets</h3>
+                        <p>Uncover the secrets of the first discovered Indus Valley city with its unique artifacts.</p>
+                        <span class="card-tag">History</span>
+                    </div>
+                </div>
+                
+                <div class="mystery-card" data-game="mohenjo-daro">
+                    <div class="card-image" style="background: linear-gradient(to right, #1a2a6c, #b21f1f);"></div>
+                    <div class="card-content">
+                        <h3>Mohenjo-Daro Enigma</h3>
+                        <p>Discover the mysteries of the "Mound of the Dead" and its advanced drainage systems.</p>
+                        <span class="card-tag">Urban Planning</span>
+                    </div>
+                </div>
+                
+                <div class="mystery-card" data-game="vedic-age">
+                    <div class="card-image" style="background: linear-gradient(to right, #4CAF50, #2E7D32);"></div>
+                    <div class="card-content">
+                        <h3>Vedic Age Mysteries</h3>
+                        <p>Explore the ancient Vedic period with its rich cultural and spiritual heritage.</p>
+                        <span class="card-tag">Spirituality</span>
+                    </div>
+                </div>
+                
+                <div class="mystery-card" data-game="ancient-scripts">
+                    <div class="card-image" style="background: linear-gradient(to right, #FF9800, #F57C00);"></div>
+                    <div class="card-content">
+                        <h3>Ancient Scripts</h3>
+                        <p>Decode the mysteries of undeciphered ancient Indian scripts and symbols.</p>
+                        <span class="card-tag">Linguistics</span>
+                    </div>
+                </div>
+                
+                <div class="mystery-card" data-game="lost-cities">
+                    <div class="card-image" style="background: linear-gradient(to right, #9C27B0, #7B1FA2);"></div>
+                    <div class="card-content">
+                        <h3>Lost Cities</h3>
+                        <p>Journey through time to explore ancient Indian cities lost to history.</p>
+                        <span class="card-tag">Exploration</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card-grid-actions">
+                <button class="btn" id="continueToEmailBtn">Continue to Quiz <i class="fas fa-arrow-right"></i></button>
+                <button class="btn secondary" id="backFromCardsBtn">Back to Home</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Email Collection Page -->
+    <div class="email-page">
+        <div class="email-container">
+            <div class="email-card">
+                <div class="email-header">
+                    <h1>Join the Journey</h1>
+                    <p>Enter your details to start the quiz and receive your results</p>
+                </div>
+                
+                <form class="email-form" id="emailForm">
+                    <div class="form-group">
+                        <label for="userName">Your Name</label>
+                        <input type="text" id="userName" name="userName" placeholder="Enter your name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userEmail">Email Address</label>
+                        <input type="email" id="userEmail" name="userEmail" placeholder="Enter your email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userPhone">Phone Number (Optional)</label>
+                        <input type="tel" id="userPhone" name="userPhone" placeholder="Enter your phone number">
+                    </div>
+                    
+                    <div class="email-actions">
+                        <button type="submit" class="email-btn primary">Start Quiz <i class="fas fa-arrow-right"></i></button>
+                        <button type="button" class="email-btn secondary" id="emailBackBtn">Back</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Page (Hidden by default) -->
+    <div class="quiz-page">
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <button class="back-button" id="backButton" aria-label="Go back to homepage">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <div class="quiz-title">Ancient Indian Mysteries Quiz</div>
+            </div>
+            
+            <div class="quiz-card">
+                <div class="card-header">
+                    <h1>Ancient Indian Mysteries Quiz</h1>
+                    <p>Test your knowledge of India's ancient secrets</p>
+                    <div class="level-badge" id="level-badge">Basic</div>
+                    <div class="progress-bar">
+                        <div class="progress" id="progress"></div>
+                    </div>
+                </div>
+                
+                <div class="card-body">
+                    <div class="stats-container">
+                        <div class="stat">
+                            <div class="stat-value" id="score">0</div>
+                            <div class="stat-label">Score</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="question-count">1/30</div>
+                            <div class="stat-label">Question</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value" id="level-value">Basic</div>
+                            <div class="stat-label">Level</div>
+                        </div>
+                    </div>
+                    
+                    <div class="question-container">
+                        <div id="question">Question will appear here</div>
+                        <div class="options" id="options"></div>
+                    </div>
+                    
+                    <div class="timer-container">
+                        <div id="timer"></div>
+                    </div>
+                    
+                    <div class="feedback-container">
+                        <div id="feedback"></div>
+                    </div>
+                    
+                    <div class="auto-advance-container">
+                        <div id="auto-advance-countdown"></div>
+                    </div>
+                    
+                    <div class="action-container">
+                        <button id="next-btn">Next Question <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ------------------- Questions Data -------------------
+        const questions = [
+            // 🟢 BASIC (1–10)
+            {
+                level: "basic",
+                question: "Indus Valley Civilization kis nadi ke kinare viksit hui thi?",
+                options: ["Ganga", "Yamuna", "Saraswati", "Sindhu"],
+                answer: "Sindhu"
+            },
+            {
+                level: "basic",
+                question: "Harappa Sabhyata kis desh mein pehli baar khoji gayi thi?",
+                options: ["India", "Pakistan", "Afghanistan", "Nepal"],
+                answer: "Pakistan"
+            },
+            {
+                level: "basic",
+                question: "Mohenjo-daro ka arth kya hai?",
+                options: ["Mritakon ka teela", "Jitiyon ka gaon", "Raja ka mahal", "Jal nagar"],
+                answer: "Mritakon ka teela"
+            },
+            {
+                level: "basic",
+                question: "Indus Valley Civilization ki script ab tak...?",
+                options: ["Padh li gayi hai", "Kho gayi hai", "Ab tak padhi nahi gayi hai", "Hindi me likhi thi"],
+                answer: "Ab tak padhi nahi gayi hai"
+            },
+            {
+                level: "basic",
+                question: "Indus sabhyata me log kis type ke gharon me rehte the?",
+                options: ["Kachcha ghar", "Bamboo house", "Pakke eent ke ghar", "Tent"],
+                answer: "Pakke eent ke ghar"
+            },
+            {
+                level: "basic",
+                question: "Indus Valley Civilization ka major occupation kya tha?",
+                options: ["Mining", "Krishi (Agriculture)", "Tourism", "IT work"],
+                answer: "Krishi (Agriculture)"
+            },
+            {
+                level: "basic",
+                question: "Indus script kis par likhi jaati thi?",
+                options: ["Patthar aur mohar par", "Notebook me", "Kapde par", "Computer me"],
+                answer: "Patthar aur mohar par"
+            },
+            {
+                level: "basic",
+                question: "Indus Valley me sabse famous mohar kis cheez ki thi?",
+                options: ["Ashva (Horse)", "Pashupati Shiva", "Buddha", "Ganesh"],
+                answer: "Pashupati Shiva"
+            },
+            {
+                level: "basic",
+                question: "Indus Valley Civilization ke log kis dhatu ka upyog jaante the?",
+                options: ["Loha", "Tamra (Copper)", "Aluminium", "Steel"],
+                answer: "Tamra (Copper)"
+            },
+            {
+                level: "basic",
+                question: "Indus Civilization ka main nagar yojana kaise tha?",
+                options: ["Circle shape", "Zigzag streets", "Grid pattern (seedhi sadken)", "Forest-based"],
+                answer: "Grid pattern (seedhi sadken)"
+            },
+
+            // 🟡 MEDIUM (11–20)
+            {
+                level: "medium",
+                question: "Indus Civilization kis time period me phali-fooli thi?",
+                options: ["5000–4000 BCE", "3300–1300 BCE", "1000–500 BCE", "200–100 BCE"],
+                answer: "3300–1300 BCE"
+            },
+            {
+                level: "medium",
+                question: "Indus Civilization me sabse pehle shahar kisne khoja tha?",
+                options: ["Mortimer Wheeler", "John Marshall", "R. D. Banerjee", "Alexander Cunningham"],
+                answer: "R. D. Banerjee"
+            },
+            {
+                level: "medium",
+                question: "Mohenjo-daro ka Great Bath kis cheez ka pramaan hai?",
+                options: ["Military training", "Religious or ritual bathing", "Water storage for farming", "Fish farming"],
+                answer: "Religious or ritual bathing"
+            },
+            {
+                level: "medium",
+                question: "Indus Civilization me likhayi kis tarah ki thi?",
+                options: ["Left to right", "Right to left", "Top to bottom", "Random"],
+                answer: "Right to left"
+            },
+            {
+                level: "medium",
+                question: "Indus Valley me sabse bada shahar kaun sa tha?",
+                options: ["Harappa", "Mohenjo-daro", "Dholavira", "Lothal"],
+                answer: "Mohenjo-daro"
+            },
+            {
+                level: "medium",
+                question: "Indus Civilization ke logon ke paas kya nahi tha?",
+                options: ["Dhatu ka gyaan", "Grid planning", "Lohe ka upyog", "Pashupati mohar"],
+                answer: "Lohe ka upyog"
+            },
+            {
+                level: "medium",
+                question: "Lothal kis ke liye prasiddh tha?",
+                options: ["Mandir", "University", "Dockyard (Bandarghaah)", "Metal industry"],
+                answer: "Dockyard (Bandarghaah)"
+            },
+            {
+                level: "medium",
+                question: "Dholavira kis rajya me sthit hai?",
+                options: ["Punjab", "Gujarat", "Rajasthan", "Uttar Pradesh"],
+                answer: "Gujarat"
+            },
+            {
+                level: "medium",
+                question: "Indus Civilization ka economic base kya tha?",
+                options: ["War and conquest", "Mining", "Krishi aur vyapar", "IT Industry"],
+                answer: "Krishi aur vyapar"
+            },
+            {
+                level: "medium",
+                question: "Indus Valley log kis prakar ka kapda pehnte the?",
+                options: ["Wool & Silk", "Synthetic", "Cotton", "Leather"],
+                answer: "Cotton"
+            },
+
+            // 🔴 HARD (21–30)
+            {
+                level: "hard",
+                question: "Indus Civilization ko kis naam se bhi jaana jaata hai?",
+                options: ["Bronze Age Civilization", "Iron Age Civilization", "Vedic Civilization", "Stone Age Civilization"],
+                answer: "Bronze Age Civilization"
+            },
+            {
+                level: "hard",
+                question: "Dholavira shahar ki khas baat kya thi?",
+                options: ["Round walls", "3-part town planning (Citadel–Middle–Lower)", "Big palace", "Huge statues"],
+                answer: "3-part town planning (Citadel–Middle–Lower)"
+            },
+            {
+                level: "hard",
+                question: "Indus script me kitne prakar ke symbols mile hain?",
+                options: ["50–100", "400–600", "10–20", "800–1000"],
+                answer: "400–600"
+            },
+            {
+                level: "hard",
+                question: "Indus Valley me paani ki vyavastha kaise thi?",
+                options: ["Only wells", "Modern pipes", "Advanced drainage & water tanks", "No water planning"],
+                answer: "Advanced drainage & water tanks"
+            },
+            {
+                level: "hard",
+                question: "Harappa Civilization kis type ki polity follow karti thi?",
+                options: ["King rule", "Military dictatorship", "Theocratic or organized civic authority", "Democratic parliament"],
+                answer: "Theocratic or organized civic authority"
+            },
+            {
+                level: "hard",
+                question: "Indus Civilization ka decline kis wajah se maana jaata hai?",
+                options: ["Alien attack", "Nuclear war", "Climate change / River shift / Invasion mix", "Earthquake only"],
+                answer: "Climate change / River shift / Invasion mix"
+            },
+            {
+                level: "hard",
+                question: "Indus Valley me horse ke pramaan...?",
+                options: ["Bahut zyada mile hain", "Bilkul nahi mile", "Sanketik (rare & debated) pramaan mile", "Modern fossils"],
+                answer: "Sanketik (rare & debated) pramaan mile"
+            },
+            {
+                level: "hard",
+                question: "Indus Civilization me likhayi kis prakaar ki thi?",
+                options: ["Alphabetic", "Logographic / pictographic", "Hieroglyphic", "Numeric"],
+                answer: "Logographic / pictographic"
+            },
+            {
+                level: "hard",
+                question: "Lothal ka dockyard kis river se judta tha?",
+                options: ["Saraswati", "Sabarmati", "Ganga", "Sutlej"],
+                answer: "Sabarmati"
+            },
+            {
+                level: "hard",
+                question: "Indus Valley ka main metal combination kya tha?",
+                options: ["Copper + Tin (Bronze)", "Iron + Carbon (Steel)", "Gold + Silver", "Zinc + Lead"],
+                answer: "Copper + Tin (Bronze)"
+            }
+        ];
+
+        // ------------------- Game Logic -------------------
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let timer;
+        let timeLeft;
+        let userRating = 0;
+        let userData = {};
+        let autoAdvanceTimer;
+        let autoAdvanceCountdown = 3; // 3 seconds before auto-advancing
+
+        // DOM Elements
+        const questionEl = document.getElementById("question");
+        const optionsEl = document.getElementById("options");
+        const feedbackEl = document.getElementById("feedback");
+        const nextBtn = document.getElementById("next-btn");
+        const scoreEl = document.getElementById("score");
+        const questionCountEl = document.getElementById("question-count");
+        const levelEl = document.getElementById("level-value");
+        const levelBadgeEl = document.getElementById("level-badge");
+        const timerEl = document.getElementById("timer");
+        const progressEl = document.getElementById("progress");
+        const cardBody = document.querySelector('.card-body');
+        const startBtn = document.getElementById("startBtn");
+        const backButton = document.getElementById("backButton");
+        const emailBackBtn = document.getElementById("emailBackBtn");
+        const emailForm = document.getElementById("emailForm");
+        const quizPage = document.querySelector(".quiz-page");
+        const emailPage = document.querySelector(".email-page");
+        const homepage = document.querySelector(".homepage");
+        const body = document.body;
+        const autoAdvanceCountdownEl = document.getElementById("auto-advance-countdown");
+        const aboutLink = document.getElementById("aboutLink");
+        const levelsLink = document.getElementById("levelsLink");
+        const howLink = document.getElementById("howLink");
+        const leaderboardLink = document.getElementById("leaderboardLink");
+        const cardGridPage = document.querySelector(".card-grid-page");
+        const continueToEmailBtn = document.getElementById("continueToEmailBtn");
+        const backFromCardsBtn = document.getElementById("backFromCardsBtn");
+        const mysteryCards = document.querySelectorAll(".mystery-card");
+
+        // Start Quiz Function - Shows Card Grid Page
+        function startQuiz() {
+            body.classList.add("card-grid-active");
+        }
+
+        // Back to Homepage Function
+        function backToHome() {
+            body.classList.remove("quiz-active");
+            body.classList.remove("email-active");
+            body.classList.remove("card-grid-active");
+            // Reset quiz state
+            currentQuestionIndex = 0;
+            score = 0;
+            clearInterval(timer);
+            clearInterval(autoAdvanceTimer);
+            
+            // Reset UI
+            cardBody.innerHTML = `
+                <div class="stats-container">
+                    <div class="stat">
+                        <div class="stat-value" id="score">0</div>
+                        <div class="stat-label">Score</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="question-count">1/30</div>
+                        <div class="stat-label">Question</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="level-value">Basic</div>
+                        <div class="stat-label">Level</div>
+                    </div>
+                </div>
+                
+                <div class="question-container">
+                    <div id="question">Question will appear here</div>
+                    <div class="options" id="options"></div>
+                </div>
+                
+                <div class="timer-container">
+                    <div id="timer"></div>
+                </div>
+                
+                <div class="feedback-container">
+                    <div id="feedback"></div>
+                </div>
+                
+                <div class="auto-advance-container">
+                    <div id="auto-advance-countdown"></div>
+                </div>
+                
+                <div class="action-container">
+                    <button id="next-btn">Next Question <i class="fas fa-arrow-right"></i></button>
+                </div>
+            `;
+            
+            // Reinitialize the quiz elements
+            questionEl.textContent = "Question will appear here";
+            optionsEl.innerHTML = "";
+            feedbackEl.textContent = "";
+            timerEl.textContent = "";
+            autoAdvanceCountdownEl.textContent = "";
+            scoreEl.textContent = "0";
+            questionCountEl.textContent = "1/30";
+            levelEl.textContent = "Basic";
+            levelBadgeEl.textContent = "Basic";
+            progressEl.style.width = "0%";
+            
+            // Reattach event listeners
+            document.getElementById("next-btn").addEventListener('click', nextQuestion);
+        }
+
+        // Initialize the quiz
+        function initQuiz() {
+            loadQuestion();
+            
+            // Set up next button event listener
+            nextBtn.addEventListener('click', nextQuestion);
+        }
+
+        function nextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < questions.length) {
+                loadQuestion();
+            } else {
+                showCompletionScreen();
+            }
+        }
+
+        function loadQuestion() {
+            clearInterval(timer);
+            clearInterval(autoAdvanceTimer);
+            const currentQuestion = questions[currentQuestionIndex];
+            
+            // Update question text
+            questionEl.textContent = currentQuestion.question;
+            
+            // Clear options and feedback
+            optionsEl.innerHTML = "";
+            feedbackEl.textContent = "";
+            feedbackEl.className = "";
+            nextBtn.style.display = "none";
+            timerEl.textContent = "";
+            autoAdvanceCountdownEl.textContent = "";
+
+            // Update progress bar
+            progressEl.style.width = `${((currentQuestionIndex + 1) / questions.length) * 100}%`;
+            
+            // Update question count
+            questionCountEl.textContent = `${currentQuestionIndex + 1}/${questions.length}`;
+            
+            // Update level display
+            const levelText = currentQuestion.level.charAt(0).toUpperCase() + currentQuestion.level.slice(1);
+            levelEl.textContent = levelText;
+            levelBadgeEl.textContent = levelText;
+
+            // Create option buttons
+            const optionLetters = ['A', 'B', 'C', 'D'];
+            currentQuestion.options.forEach((option, index) => {
+                const button = document.createElement("button");
+                button.className = "option-btn";
+                button.innerHTML = `<span class="option-icon">${optionLetters[index]}</span> ${option}`;
+                button.addEventListener('click', () => checkAnswer(option, currentQuestion));
+                optionsEl.appendChild(button);
+            });
+        }
+
+        function checkAnswer(selectedOption, currentQuestion) {
+            clearInterval(timer);
+            const optionButtons = document.querySelectorAll('.option-btn');
+            
+            // Disable all buttons
+            disableOptions();
+            
+            // Find the correct answer index
+            const correctIndex = currentQuestion.options.indexOf(currentQuestion.answer);
+            
+            // Highlight correct answer
+            optionButtons[correctIndex].classList.add('correct');
+            
+            if (selectedOption === currentQuestion.answer) {
+                feedbackEl.textContent = "✅ Correct! Well done!";
+                feedbackEl.className = "correct-feedback";
+                
+                // Calculate score based on level
+                if (currentQuestion.level === "basic") score += 10;
+                else if (currentQuestion.level === "medium") score += 20;
+                else score += 30;
+                
+            } else {
+                feedbackEl.textContent = `❌ Incorrect! The correct answer is: ${currentQuestion.answer}`;
+                feedbackEl.className = "wrong-feedback";
+                
+                // Find and highlight the wrong answer
+                const wrongIndex = currentQuestion.options.indexOf(selectedOption);
+                optionButtons[wrongIndex].classList.add('wrong');
+            }
+            
+            scoreEl.textContent = score;
+            
+            // Start auto-advance countdown
+            startAutoAdvanceCountdown();
+        }
+
+        function startAutoAdvanceCountdown() {
+            let countdown = autoAdvanceCountdown;
+            autoAdvanceCountdownEl.textContent = `Next question in ${countdown} seconds`;
+            autoAdvanceCountdownEl.style.display = "block";
+            
+            autoAdvanceTimer = setInterval(() => {
+                countdown--;
+                autoAdvanceCountdownEl.textContent = `Next question in ${countdown} seconds`;
+                
+                if (countdown <= 0) {
+                    clearInterval(autoAdvanceTimer);
+                    nextQuestion();
+                }
+            }, 1000);
+        }
+
+        function disableOptions() {
+            const optionButtons = document.querySelectorAll('.option-btn');
+            optionButtons.forEach(button => {
+                button.onclick = null;
+                button.style.cursor = 'default';
+                button.style.transform = 'none';
+                button.style.boxShadow = 'none';
+            });
+        }
+
+        function showCompletionScreen() {
+            const percentage = Math.round((score / (questions.length * 30)) * 100);
+            
+            cardBody.innerHTML = `
+                <div class="quiz-complete">
+                    <i class="fas fa-trophy"></i>
+                    <h2>Quiz Completed!</h2>
+                    <p>Your final score: <strong>${score}</strong> out of ${questions.length * 30}</p>
+                    <p>You answered ${percentage}% correctly!</p>
+                    
+                    <div class="rating-container">
+                        <div class="rating-title">Rate this quiz:</div>
+                        <div class="stars">
+                            <i class="fas fa-star star" data-rating="1"></i>
+                            <i class="fas fa-star star" data-rating="2"></i>
+                            <i class="fas fa-star star" data-rating="3"></i>
+                            <i class="fas fa-star star" data-rating="4"></i>
+                            <i class="fas fa-star star" data-rating="5"></i>
+                        </div>
+                        <div class="rating-feedback" id="rating-feedback"></div>
+                    </div>
+                    
+                    <button class="restart-btn" id="restart-btn">Restart Quiz <i class="fas fa-redo"></i></button>
+                </div>
+            `;
+            
+            // Set up star rating functionality
+            setupStarRating();
+            
+            // Set up restart button
+            document.getElementById("restart-btn").addEventListener("click", restartQuiz);
+        }
+
+        function setupStarRating() {
+            const stars = document.querySelectorAll('.star');
+            const ratingFeedback = document.getElementById('rating-feedback');
+            
+            const ratingMessages = {
+                1: "Thanks for your feedback. We'll try to improve!",
+                2: "Thank you. We appreciate your feedback!",
+                3: "Thank you for your rating!",
+                4: "Thank you! We're glad you enjoyed the quiz!",
+                5: "Thank you for the perfect rating! We're thrilled you loved it!"
+            };
+            
+            stars.forEach(star => {
+                star.addEventListener('click', () => {
+                    const rating = parseInt(star.getAttribute('data-rating'));
+                    userRating = rating;
+                    
+                    // Update star appearance
+                    stars.forEach((s, index) => {
+                        if (index < rating) {
+                            s.classList.add('active');
+                        } else {
+                            s.classList.remove('active');
+                        }
+                    });
+                    
+                    // Show feedback message
+                    ratingFeedback.textContent = ratingMessages[rating];
+                    
+                    // In a real app, you would send the rating to a server here
+                    console.log(`User rated the quiz: ${rating} stars`);
+                });
+                
+                // Add hover effect
+                star.addEventListener('mouseover', () => {
+                    const rating = parseInt(star.getAttribute('data-rating'));
+                    stars.forEach((s, index) => {
+                        if (index < rating) {
+                            s.style.color = '#ffc107';
+                        }
+                    });
+                });
+                
+                star.addEventListener('mouseout', () => {
+                    stars.forEach((s, index) => {
+                        if (index >= userRating) {
+                            s.style.color = userRating > index ? '#ffc107' : '#ddd';
+                        }
+                    });
+                });
+            });
+        }
+
+        function restartQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            userRating = 0;
+            
+            cardBody.innerHTML = `
+                <div class="stats-container">
+                    <div class="stat">
+                        <div class="stat-value" id="score">0</div>
+                        <div class="stat-label">Score</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="question-count">1/30</div>
+                        <div class="stat-label">Question</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="level-value">Basic</div>
+                        <div class="stat-label">Level</div>
+                    </div>
+                </div>
+                
+                <div class="question-container">
+                    <div id="question">Question will appear here</div>
+                    <div class="options" id="options"></div>
+                </div>
+                
+                <div class="timer-container">
+                    <div id="timer"></div>
+                </div>
+                
+                <div class="feedback-container">
+                    <div id="feedback"></div>
+                </div>
+                
+                <div class="auto-advance-container">
+                    <div id="auto-advance-countdown"></div>
+                </div>
+                
+                <div class="action-container">
+                    <button id="next-btn">Next Question <i class="fas fa-arrow-right"></i></button>
+                </div>
+            `;
+            
+            // Reinitialize the quiz
+            initQuiz();
+        }
+
+        // Event Listeners
+        startBtn.addEventListener('click', startQuiz);
+        backButton.addEventListener('click', backToHome);
+        emailBackBtn.addEventListener('click', backToHome);
+        continueToEmailBtn.addEventListener('click', function() {
+            body.classList.remove("card-grid-active");
+            body.classList.add("email-active");
+        });
+        backFromCardsBtn.addEventListener('click', backToHome);
+
+        // Mystery card selection
+        mysteryCards.forEach(card => {
+            card.addEventListener('click', function() {
+                // Remove active class from all cards
+                mysteryCards.forEach(c => c.classList.remove('active'));
+                // Add active class to clicked card
+                this.classList.add('active');
+                
+                // You can store the selected game type here if needed
+                const gameType = this.getAttribute('data-game');
+                console.log(`Selected game: ${gameType}`);
+            });
+        });
+
+        // Email form submission
+        emailForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get user data
+            userData = {
+                name: document.getElementById('userName').value,
+                email: document.getElementById('userEmail').value,
+                phone: document.getElementById('userPhone').value
+            };
+            
+            // In a real app, you would send this data to a server here
+            console.log('User data collected:', userData);
+            
+            // Switch to quiz page
+            body.classList.remove("email-active");
+            body.classList.add("quiz-active");
+            
+            // Initialize the quiz
+            initQuiz();
+        });
+
+        // Learn More button functionality
+        document.getElementById("learnBtn").addEventListener("click", function() {
+            alert("This quiz explores 30 ancient Indian mysteries across three difficulty levels. After answering each question, the next one will automatically appear in 3 seconds. No need to click 'Next'!");
+        });
+
+        // Navigation links functionality
+        aboutLink.addEventListener("click", function(e) {
+            e.preventDefault();
+            alert("Ancient Indian Mysteries Quiz explores the fascinating history and unsolved mysteries of ancient Indian civilizations. Test your knowledge and learn about the Indus Valley Civilization and more!");
+        });
+
+        levelsLink.addEventListener("click", function(e) {
+            e.preventDefault();
+            alert("The quiz has three levels:\n\n• Basic: 10 questions\n• Medium: 10 questions\n• Hard: 10 questions\n\nQuestions auto-advance after you answer!");
+        });
+
+        howLink.addEventListener("click", function(e) {
+            e.preventDefault();
+            alert("How to play:\n\n1. Answer each question by clicking on an option\n2. After answering, the next question will appear automatically in 3 seconds\n3. Earn points for correct answers\n4. Complete all 30 questions to see your final score");
+        });
+
+        leaderboardLink.addEventListener("click", function(e) {
+            e.preventDefault();
+            alert("Leaderboard feature coming soon! Complete the quiz to see how you rank against other players.");
+        });
+    </script>
+</body>
+</html>
